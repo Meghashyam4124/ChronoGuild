@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChronoGuild</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Chronoguild.css"></head><body>
+<div id="tg"><button id="mp" title="Pause menu (Esc)">&#9776;</button><button id="mm" title="Music">🎵</button><button id="ms" title="Sound effects">🔊</button></div>
+<div id="app">
+<div id="hud"></div>
+<div id="bw"><div id="in"><svg id="bd" viewBox="0 0 1507 1044"></svg><canvas id="pt"></canvas><div id="fx"></div><div id="scan"></div></div></div>
+<div id="hint"></div>
+<div id="bar">
+<button id="b-dep">Deploy Agent<small>play an Agent card</small></button>
+<button id="b-mov">Move Agent<small>1 action</small></button>
+<button id="b-evt">Trigger Event<small>2 energy</small></button>
+<button id="b-ers">Erase<small>3 energy + paradox</small></button>
+<button id="b-res">Research<small>1 energy: draw 2, discard 1</small></button>
+<button id="b-end">End Turn</button>
+</div>
+<div id="dock">
+<div id="gp"><img id="gimg" alt="Guild board" title="Click to enlarge"><div class="gt"><b id="gn" class="o"></b><small id="gpas"></small><small id="gact"></small><button id="ga">Guild power</button></div></div>
+<div id="hw"><div id="cbar"></div><div id="hand"></div></div>
+<div id="piles"><div id="deck" class="pile"><span class="back">⌛</span><b id="dkn">0</b><small>Deck</small></div><div id="disc" class="pile"><img alt=""><b id="dsn">0</b><small>Discard</small></div><div id="pdk" class="pile sm" title="Paradox deck (separate from the main deck)"><span class="back">☠</span><b id="pdn">0</b><small>Paradox</small></div></div>
+</div>
+<div id="log"></div>
+</div>
+<div id="flash"></div>
+<div class="ov" id="ov"></div>
+<div id="mn" class="ov s"><div id="mnpar"><div id="mnimg"></div></div><canvas id="mbg"></canvas><div id="mnfc"></div><div class="vig"></div>
+<div class="mnc"><div class="emb">&#8987;</div><h1 class="logo" data-t="CHRONOGUILD">CHRONOGUILD</h1><p class="tag o">Every Era Has its Price.</p>
+<div class="mnb"><button id="m-play" class="pri">Play</button><button id="m-how">How to Play</button><button id="m-set">Settings</button><button id="m-cr">Credits</button></div>
+<small class="hintsnd">Click anywhere to enable sound</small></div><div class="foot">Varda Studios &middot; 1&ndash;5 players &middot; solo, pass &amp; play, online &middot; 10 rounds</div></div>
+<div class="ov" id="st"></div><div class="ov" id="ht"></div><div class="ov" id="cr"></div><div class="ov" id="pz"></div>
+<div class="ov" id="gs"></div><div class="ov" id="pm"></div><div class="ov" id="pass"></div>
+<div id="md"></div><div id="sc"></div>
+<div id="dice"><div id="dn">?</div><div id="dt"></div><div id="dq"></div></div><div id="toast"></div>
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="Chronodata.js"></script><script src="Chronoguild.js"></script></body></html>
